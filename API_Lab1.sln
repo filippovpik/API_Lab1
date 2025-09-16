@@ -5,6 +5,8 @@ VisualStudioVersion = 17.12.35707.178 d17.12
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task1_1_comments", "Task1_1_comments\Task1_1_comments.csproj", "{9BCA6446-7BE4-4893-AC9A-CD1DF37352D3}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task1_1 refactoring", "Task1_1 refactoring\Task1_1 refactoring.csproj", "{BC3BBD62-4271-4A6F-A68A-739ED282A26F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{9BCA6446-7BE4-4893-AC9A-CD1DF37352D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9BCA6446-7BE4-4893-AC9A-CD1DF37352D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9BCA6446-7BE4-4893-AC9A-CD1DF37352D3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC3BBD62-4271-4A6F-A68A-739ED282A26F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC3BBD62-4271-4A6F-A68A-739ED282A26F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC3BBD62-4271-4A6F-A68A-739ED282A26F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC3BBD62-4271-4A6F-A68A-739ED282A26F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
